@@ -1,6 +1,6 @@
 # Security Standard
 
-> **Status:** v2.0.0 · **Owner:** Sertel Sekerci · **Applies to:** every application of mine
+> **Status:** v2.0.1 · **Owner:** Sertel Sekerci · **Applies to:** every application of mine
 > **Last updated:** 2026-12-13
 > **Cites:** none
 
@@ -12,7 +12,7 @@ This standard governs secrets, authentication and authorisation, input handling,
 storage protection, container hygiene, and the audit trail.
 
 It does not govern what is written to logs (`LOGGING_STANDARD`), how configuration is loaded
-(`CONFIGURATION_STANDARD`), or the build and deploy pipeline (`CI_CD_STANDARD`); it names the checks those
+(`CONFIG_DEPLOYMENT_STANDARD`), or the build and deploy pipeline (`CI_CD_STANDARD`); it names the checks those
 standards run.
 
 ## 2. Principles
@@ -95,3 +95,4 @@ every Basis is JDG until one is read and the row says so.
 | 1.0.0 | 2026-12-12 | First version. |
 | 1.1.0 | 2026-12-12 | Rules 9 to 14 added (password storage, rate limits, headers, audit log, no home-made crypto, image hygiene). |
 | 2.0.0 | 2026-12-13 | Aligned to the standard template format: file renamed `SECURITY_STANDARD.md`, IDs `SEC-n` became `SECU-n`, seven-column rule tables, header, purpose, principles, anti-patterns, maturation. Rule text unchanged. |
+| 2.0.1 | 2026-12-13 | The reference to the renamed configuration standard now reads `CONFIG_DEPLOYMENT_STANDARD`. Rule text unchanged. |

@@ -1,8 +1,8 @@
 # Documentation Standard
 
-> **Status:** v2.0.0 · **Owner:** Sertel Sekerci · **Applies to:** every application of mine
+> **Status:** v2.0.1 · **Owner:** Sertel Sekerci · **Applies to:** every application of mine
 > **Last updated:** 2026-12-13
-> **Cites:** API_STANDARD v2.0.0, CONFIGURATION_STANDARD v2.0.0
+> **Cites:** API_STANDARD v2.0.0, CONFIG_DEPLOYMENT_STANDARD v3.0.0
 
 ---
 
@@ -11,7 +11,7 @@
 This standard governs the README, where each fact lives, decision records, change history, the runbook, and how
 documentation is kept true.
 
-It does not govern what an API or a setting must contain (`API_STANDARD`, `CONFIGURATION_STANDARD`), how a commit
+It does not govern what an API or a setting must contain (`API_STANDARD`, `CONFIG_DEPLOYMENT_STANDARD`), how a commit
 message is written (`GIT_WORKFLOW_STANDARD`), or code comments (`CODE_QUALITY_STANDARD`).
 
 ## 2. Principles
@@ -40,7 +40,7 @@ message is written (`GIT_WORKFLOW_STANDARD`), or code comments (`CODE_QUALITY_ST
 | DOCS-5 | A decision that costs something to reverse gets a short record (context, decision, consequences), one file each, and an accepted record is replaced, not edited. | The reason is the part that gets lost. | [industry] Nygard, Documenting Architecture Decisions | judgement | JDG | active |
 | DOCS-6 | A "cannot" or "does not" claim carries the date it was checked. | Capabilities change; an undated claim ages silently. | [team] own practice | judgement | JDG | active |
 | DOCS-7 | Every standard and public document keeps a change history with a version, a date, and what changed. | A reader can tell what moved since they last read it. | [industry] Keep a Changelog | judgement | JDG | active |
-| DOCS-9 | Every setting, endpoint and exit code a user can meet is documented where they will look for it (see CONF-2, APIS-5). | Undocumented behaviour is behaviour nobody can rely on. | [team] own practice | judgement | JDG | active |
+| DOCS-9 | Every setting, endpoint and exit code a user can meet is documented where they will look for it (see CFGD-2, APIS-5). | Undocumented behaviour is behaviour nobody can rely on. | [team] own practice | judgement | JDG | active |
 | DOCS-10 | A runbook per service: how to start, stop, roll back, and the first three things to check when it fails. | The person on call at 3 a.m. is not the person who wrote it. | [industry] Google SRE Book, Being On-Call | judgement | JDG | active |
 | DOCS-11 | Write for one named reader in plain sentences; define a term at first use; a diagram is kept as text (Mermaid) in the repo. | A picture that cannot be diffed goes stale. | [team] own practice | judgement | JDG | active |
 
@@ -87,3 +87,4 @@ every Basis is JDG until one is read and the row says so.
 | 1.0.0 | 2026-12-12 | First version. |
 | 1.1.0 | 2026-12-12 | Rules 8 to 11 added (README commands tested, user-facing facts, runbook, plain writing). |
 | 2.0.0 | 2026-12-13 | Aligned to the standard template format: file renamed `DOCUMENTATION_STANDARD.md`, IDs `DOC-n` became `DOCS-n`, seven-column rule tables, header, `Cites:` line, purpose, principles, anti-patterns, maturation. Rule text unchanged. |
+| 2.0.1 | 2026-12-13 | References follow two renames: the `Cites:` line and the scope text name `CONFIG_DEPLOYMENT_STANDARD` v3.0.0, and DOCS-9 points to CFGD-2 (was CONF-2). Rule text otherwise unchanged. |

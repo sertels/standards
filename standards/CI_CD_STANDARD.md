@@ -1,8 +1,8 @@
 # CI/CD Standard
 
-> **Status:** v2.0.0 · **Owner:** Sertel Sekerci · **Applies to:** every application of mine that is built and deployed
+> **Status:** v2.0.1 · **Owner:** Sertel Sekerci · **Applies to:** every application of mine that is built and deployed
 > **Last updated:** 2026-12-13
-> **Cites:** SECURITY_STANDARD v2.0.0, TESTING_STANDARD v2.0.0
+> **Cites:** SECURITY_STANDARD v2.0.1, TESTING_STANDARD v2.0.0
 
 ---
 
@@ -13,7 +13,7 @@ run, and how it is rolled back.
 
 It does not govern what the tests contain (`TESTING_STANDARD`), how secrets are kept out of source
 (`SECURITY_STANDARD`; this standard only covers the secrets the pipeline holds), how branches and tags are managed
-(`GIT_WORKFLOW_STANDARD`), or how settings differ between environments (`CONFIGURATION_STANDARD`).
+(`GIT_WORKFLOW_STANDARD`), or how settings differ between environments (`CONFIG_DEPLOYMENT_STANDARD`).
 
 ## 2. Principles
 
@@ -82,3 +82,4 @@ every Basis is JDG until one is read and the row says so.
 |---------|------|--------|
 | 1.0.0 | 2026-12-12 | First version. |
 | 2.0.0 | 2026-12-13 | Aligned to the standard template format: file renamed `CI_CD_STANDARD.md`, IDs `CI-n` became `CICD-n`, seven-column rule tables, header, `Cites:` line, purpose, principles, anti-patterns, maturation. Rule text unchanged. |
+| 2.0.1 | 2026-12-13 | The reference to the renamed configuration standard now reads `CONFIG_DEPLOYMENT_STANDARD`; `Cites:` follows `SECURITY_STANDARD` v2.0.1. Rule text unchanged. |

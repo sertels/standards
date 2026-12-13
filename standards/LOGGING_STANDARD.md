@@ -1,6 +1,6 @@
 # Logging Standard
 
-> **Status:** v2.0.0 · **Owner:** Sertel Sekerci · **Applies to:** every application of mine, any language
+> **Status:** v2.0.1 · **Owner:** Sertel Sekerci · **Applies to:** every application of mine, any language
 > **Last updated:** 2026-12-13
 > **Cites:** none
 
@@ -11,7 +11,7 @@
 This standard governs what an application writes to its log: format, timestamps, levels, what must never appear,
 how often, and how long it is kept.
 
-It does not govern metrics, health checks or alerts (`OBSERVABILITY_STANDARD`), how an error is raised or wrapped
+It does not govern metrics, health checks or alerts (`HEALTH_READINESS_STANDARD`), how an error is raised or wrapped
 (`ERROR_HANDLING_STANDARD`), or which secrets exist (`SECURITY_STANDARD`).
 
 ## 2. Principles
@@ -87,3 +87,4 @@ every Basis is JDG until one is read and the row says so.
 | 1.0.0 | 2026-12-12 | First version. |
 | 1.1.0 | 2026-12-12 | Rules 7 to 11 added (stdout, stable event names, request line, sampling, retention). |
 | 2.0.0 | 2026-12-13 | Aligned to the standard template format: file renamed `LOGGING_STANDARD.md`, IDs `LOG-n` became `LOGG-n`, seven-column rule tables, header, purpose, principles, anti-patterns, maturation. Rule text unchanged. |
+| 2.0.1 | 2026-12-13 | The reference to the renamed observability standard now reads `HEALTH_READINESS_STANDARD`. Rule text unchanged. |
