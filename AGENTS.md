@@ -28,5 +28,6 @@ IDs are unique, and the version in the header matches the last row of the change
 - `CLAUDE.md` is exactly the line `@AGENTS.md`. Keep this file to commands and invariants; the rules live in
   `standards/`.
 - Every session on this machine must follow these standards: the global `~/.copilot/copilot-instructions.md`
-  points all sessions at this repo. This repo stays text-only; shared scripts and libraries live in a separate
-  personal `tools` repo, never copied between projects.
+  points all sessions at this repo, and the `~/.copilot` git repo (`copilot-config`) version-controls the
+  global mechanisms (instructions, hooks, gates) and auto-pulls this repo at every session start.
+  This repo stays text-only; shared scripts and libraries must have one home, never copied between projects.
