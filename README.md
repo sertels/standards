@@ -66,6 +66,17 @@ The rule numbers never changed; only prefixes did. `OLD-n` became `NEW-n` for ev
 | `CQ` | `CODQ` | CODE_QUALITY_STANDARD |
 | `OBS` | `OBSV` (then `HLTH` in v3.0.0) | HEALTH_READINESS_STANDARD |
 
+## Tooling and enforcement
+
+These standards are not just text: every session on my machines follows them, and new projects
+start from a compliant skeleton. The shared tooling ("tools") has one home per artefact:
+
+| Repo | What it does for these standards |
+|------|----------------------------------|
+| `sertels/session-board` | session panel, bridge and board: every session reports tasks and open questions here |
+| `~/.copilot` (`copilot-config`, local git repo) | global instructions pointing all sessions at this repo; a task gate on `task_complete`; a pre-commit docs gate; auto-pull of this repo at every session start |
+| `sertels/project-skeleton` | standards-compliant starting point: README/CHANGELOG/ADR/runbook templates, CI skeleton, and a compliance checklist mapping every standard to concrete artefacts |
+
 ## Not covered here
 
 Larger setups have standards for these areas. None is written here; add one when a personal project needs it.
