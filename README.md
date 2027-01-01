@@ -73,9 +73,12 @@ start from a compliant skeleton. The shared tooling ("tools") has one home per a
 
 | Repo | What it does for these standards |
 |------|----------------------------------|
-| `sertels/session-board` | session panel, bridge and board: every session reports tasks and open questions here |
-| `~/.copilot` (`copilot-config`, local git repo) | global instructions pointing all sessions at this repo; a task gate on `task_complete`; a pre-commit docs gate; auto-pull of this repo at every session start |
-| `sertels/project-skeleton` | standards-compliant starting point: README/CHANGELOG/ADR/runbook templates, CI skeleton, and a compliance checklist mapping every standard to concrete artefacts |
+| [`sertels/session-board`](https://github.com/sertels/session-board) | session panel, bridge and board: every session reports tasks and open questions here |
+| `~/.copilot` (`sertels/copilot-config`, private) | global instructions pointing all sessions at this repo; a task gate on `task_complete`; a pre-commit docs gate; auto-pull of this repo at every session start |
+| [`sertels/project-skeleton`](https://github.com/sertels/project-skeleton) | standards-compliant starting point: README/CHANGELOG/ADR/runbook templates, CI skeleton, and a compliance checklist mapping every standard to concrete artefacts |
+
+Personal engineering repos follow the `project-*` naming convention; only `project-skeleton` is a
+GitHub template repo.
 
 ## Not covered here
 
