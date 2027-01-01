@@ -27,3 +27,6 @@ IDs are unique, and the version in the header matches the last row of the change
 - Commit as Sertel Sekerci <sertel@gmail.com>. Stage with explicit pathspecs, never `git add -A`.
 - `CLAUDE.md` is exactly the line `@AGENTS.md`. Keep this file to commands and invariants; the rules live in
   `standards/`.
+- Every session on this machine must follow these standards: the global `~/.copilot/copilot-instructions.md`
+  points all sessions at this repo. This repo stays text-only; shared scripts and libraries live in a separate
+  personal `tools` repo, never copied between projects.
